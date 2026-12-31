@@ -1,0 +1,66 @@
+# ---------- Secrets: never upload these ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---------- Virtual environment ----------
+venv/
+.venv/
+env/
+
+# ---------- Files Python creates by itself ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# ---------- Django ----------
+# Local database
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-shm
+*.sqlite3-wal
+
+# Files sent by users
+/media/
+
+# Copies made by "collectstatic"
+/staticfiles/
+
+# Personal settings
+local_settings.py
+
+# ---------- Logs ----------
+*.log
+logs/
+
+# ---------- Tests ----------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# ---------- Code checkers ----------
+.mypy_cache/
+.ruff_cache/
+
+# ---------- Notebooks ----------
+.ipynb_checkpoints/
+
+# ---------- Editors ----------
+.vscode/
+.idea/
+*.swp
+
+# ---------- Windows and Mac ----------
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---------- Temporary files and backups ----------
+*.tmp
+*.bak
